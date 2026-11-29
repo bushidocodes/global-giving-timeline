@@ -12,4 +12,4 @@ updates:
       development:
         dependency-type: development
     cooldown:
-      default-days: 7
+      default-days: 3
