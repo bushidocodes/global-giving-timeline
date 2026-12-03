@@ -5,15 +5,15 @@
   "type": "module",
   "packageManager": "pnpm@11.5.0",
   "dependencies": {
-    "@reduxjs/toolkit": "^2.13.0",
+    "@reduxjs/toolkit": "^2.15.0",
     "cors": "^2.8.5",
     "express": "^5.3.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "react-player": "^3.4.0",
-    "react-redux": "^9.3.0",
+    "react-redux": "^9.3.1",
     "react-select": "^5.10.0",
-    "styled-components": "^6.6.0"
+    "styled-components": "^6.7.0"
   },
   "scripts": {
     "start": "vite",
